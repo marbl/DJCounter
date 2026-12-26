@@ -1,0 +1,8 @@
+Sample	REF	TG	TG_count	Background	DJ_count	Mode
+10x	GRCh38	DJ_filt	18454856	9.91228	10.76114	High-resolution
+1x	GRCh38	DJ_filt	1817394	0.990165	10.60870	High-resolution
+20x	GRCh38	DJ_filt	36834952	19.8235	10.73991	High-resolution
+30x	GRCh38	DJ_filt	55252051	29.7317	10.74112	High-resolution
+40x	GRCh38	DJ_filt	73824585	39.6405	10.76423	High-resolution
+50x	GRCh38	DJ_filt	92374841	49.5523	10.77484	High-resolution
+5x	GRCh38	DJ_filt	9195599	4.95491	10.72668	High-resolution

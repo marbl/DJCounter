@@ -1,0 +1,8 @@
+Sample	REF	TG	TG_count	Background	DJ_count	Mode
+10x	GRCh38	DJ_filt	123057	.06472	10.98964	Fast-precise
+1x	GRCh38	DJ_filt	12113	.00647	10.82071	Fast-precise
+20x	GRCh38	DJ_filt	245623	.12946	10.96608	Fast-precise
+30x	GRCh38	DJ_filt	368507	.19421	10.96714	Fast-precise
+40x	GRCh38	DJ_filt	492413	.25895	10.99092	Fast-precise
+50x	GRCh38	DJ_filt	616152	.32368	11.00253	Fast-precise
+5x	GRCh38	DJ_filt	61321	.03237	10.94933	Fast-precise

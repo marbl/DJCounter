@@ -1,0 +1,10 @@
+NewName	OldName	Notes
+Fast	fast.byWGS
+Fast-precise	fast-accurate.byWGS or fast-precise.byWGS
+High-resolution	high-accurate-coverage.byChr
+Fast-refine	high-accurate.byChr or high-refine.byChr	Experimental_removed
+
+#fast_mode_1kgp = pd.read_csv(f'{inDir}/fast.byWGS.1kgp.txt', sep='\t')
+fast_precise_mode_1kgp = pd.read_csv(f'{inDir}/fast-precise.byWGS.1kgp.txt', sep='\t') # forma fast-accurate
+#high_resolution_mode_1kgp = pd.read_csv(f'{inDir}/high-resolution.byChr.1kgp.txt', sep='\t') # forma high-accurate-coverage
+#high_refine_mode_1kgp = pd.read_csv(f'{inDir}/high-refine.byChr.1kgp.txt', sep='\t') # forma high-accurate

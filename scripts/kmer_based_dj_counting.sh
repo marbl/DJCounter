@@ -102,6 +102,8 @@ if [[ -z $tmp ]]; then
   else
     tmp="/lscratch/$SLURM_JOB_ID"
   fi
+else
+  mkdir -p "$tmp"
 fi
 
 if [[ -s DJcounts/${sample}_DJ_count.txt ]]; then
