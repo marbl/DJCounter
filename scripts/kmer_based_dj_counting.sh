@@ -122,10 +122,13 @@ if [[ -d $tmp/${sample}.k31.meryl ]]; then
 else
   input=$(echo $input | tr ',' ' ')
   echo "Counting kmers for ${sample} from ${input}"
-	if ! [[ -s $input ]]; then
-	  echo "$input file is empty."
-	  exit 1
-	fi
+  for f in $input; do
+    if ! [[ -s $f ]]; then
+      echo "ERROR: $f file is empty."
+      exit 1
+    fi
+  done
+
   meryl count k=31 threads=${cpus} memory=${mem} output $tmp/${sample}.k31.meryl ${input}
   meryl histogram $tmp/${sample}.k31.meryl > hist/${sample}.k31.hist
 fi
